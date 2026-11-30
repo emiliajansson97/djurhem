@@ -1,13 +1,21 @@
 public class Main {
-    public static void main(String[] args){
+    public static void main(String[] args) {
         System.out.println("Katthemmet öppnar!");
-        Katt a = new Katt("Alfred", 7, "katt", "kattmat");
-        Hund b = new Hund("Boris", 12, "hund", "hundmat");
-        a.visa();
-        b.visa();
-        b.andraVikt(3);
-        b.visa();
+        Katt alfred = new Katt("Alfred", 7, "katt", "kattmat", "Maine coon");
+        Hund boris = new Hund("Boris", 12, "hund", "hundmat", "Bulldog");
+        skrivsin(alfred);
+        skrivsin(boris);
+        boris.andraVikt(0);
+        boris.fakta();
+        boris.andraVikt(3);
+        boris.fakta();
         System.out.println("Djurhemmet stänger");
         System.out.println("Antal djur " + Djur.getAntalDjur());
+
     }
+    public static void skrivsin(Djur a) {
+        a.valkommen();
+        a.fakta();
+    }
+
 }

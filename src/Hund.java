@@ -1,13 +1,13 @@
 public class Hund extends Djur{
-    String mat;
+    String ras;
 
-    public Hund(String namn, int vikt, String art, String mat) {
-        super(namn, vikt, art);
-        this.mat = mat;
+    public Hund(String namn, int vikt, String typ, String mat, String ras) {
+        super(namn, vikt, typ, mat);
+        this.ras = ras;
     }
 
     @Override
-    public void visa() {
-        System.out.println(getNamn() + " är en " + getArt() + " som väger " + getVikt() + " kg. " + getNamn() + " äter " + mat);
+    public void fakta() {
+        System.out.println(getNamn() + " är en " + getTyp() + ", " + ras + " som väger " + getVikt() + " kg. " + getNamn() + " äter " + getMat());
     }
 }
