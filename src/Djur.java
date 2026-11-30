@@ -1,11 +1,11 @@
 public abstract class Djur {
     private String namn;
-    private int vikt;
+    private double vikt;
     private final String typ;
     private String mat;
     private static int antalDjur = 0;
 
-    public Djur(String namn, int vikt, String typ, String mat) {
+    public Djur(String namn, double vikt, String typ, String mat) {
         this.namn = namn;
         this.vikt = vikt;
         this.typ = typ;
@@ -22,15 +22,14 @@ public abstract class Djur {
     public String getNamn() {
         return namn;
     }
-    public int getVikt() {
+    public double getVikt() {
         return vikt;
     }
-
     public String getMat() {
         return mat;
     }
 
-    public boolean andraVikt(int nyVikt) {
+    public boolean andraVikt(double nyVikt) {
         if(nyVikt <= 0) {
             System.out.println("Vikten kan inte vara 0 eller mindre. Vikten har inte ändrats");
             return false;
@@ -40,6 +39,7 @@ public abstract class Djur {
             return true;
         }
     }
+
     public void valkommen() {
         System.out.println("Vi hälsar " + getNamn() + " välkommen!");
     }

@@ -1,7 +1,7 @@
 public class Hund extends Djur{
     String ras;
 
-    public Hund(String namn, int vikt, String typ, String mat, String ras) {
+    public Hund(String namn, double vikt, String typ, String mat, String ras) {
         super(namn, vikt, typ, mat);
         this.ras = ras;
     }
