@@ -9,8 +9,15 @@ public class Main {
         boris.fakta();
         boris.andraVikt(3);
         boris.fakta();
-        System.out.println("Djurhemmet stänger");
+
+        System.out.println("Djurhemmet stänger ");
         System.out.println("Antal djur " + Djur.getAntalDjur());
+        Djur[] namnlista = {alfred, boris};
+        for (int i = 0; i < namnlista.length; i++) {
+            System.out.println(namnlista[i].getNamn());
+        }
+
+
 
     }
     public static void skrivsin(Djur a) {
