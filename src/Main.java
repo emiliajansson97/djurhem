@@ -1,7 +1,7 @@
 public class Main {
     public static void main(String[] args) {
         System.out.println("Katthemmet öppnar!");
-        Katt alfred = new Katt("Alfred", 7, "katt", "kattmat", "Maine coon");
+        Katt alfred = new Katt("Alfred", 7.5, "katt", "kattmat", "Maine coon");
         Hund boris = new Hund("Boris", 12, "hund", "hundmat", "Bulldog");
         Fisk nemo = new Fisk("Nemo", 0.2, "fisk", "flingor", "clownfisk");
         skrivsin(alfred);

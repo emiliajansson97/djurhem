@@ -1,5 +1,5 @@
 public class Fisk extends Djur{
-    String art;
+    private String art;
 
     public Fisk(String namn, double vikt, String typ, String mat, String art){
         super(namn, vikt, typ, mat);

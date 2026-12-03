@@ -1,5 +1,5 @@
 public class Hund extends Djur{
-    String ras;
+    private String ras;
 
     public Hund(String namn, double vikt, String typ, String mat, String ras) {
         super(namn, vikt, typ, mat);
